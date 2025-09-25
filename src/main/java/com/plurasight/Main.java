@@ -13,9 +13,17 @@ public class Main {
         double SecondNumber = Keyboard.nextDouble();
         Keyboard.nextLine();
 
-        //System.out.println("Add: + \n Subtract: - \n Multiply: * \n Divide: / \n Please Type the sign of the operation: ");
-        //String Operation = Keyboard.nextLine();
+        System.out.println("Add: + \n Subtract: - \n Multiply: * \n Divide: / \n Please Type the sign of the operation: ");
+        String Operation = Keyboard.nextLine();
 
-        System.out.println(FirstNumber + " * " + SecondNumber + " = " + (FirstNumber * SecondNumber));
+        if (Operation.equals("+")) {
+            System.out.println(FirstNumber + " * " + SecondNumber + " = " + (FirstNumber + SecondNumber));
+        } else if (Operation.equals("-")) {
+            System.out.println(FirstNumber + " * " + SecondNumber + " = " + (FirstNumber - SecondNumber));
+        } else if (Operation.equals("*")) {
+            System.out.println(FirstNumber + " * " + SecondNumber + " = " + (FirstNumber * SecondNumber));
+        } else if (Operation.equals("/")) {
+            System.out.println(FirstNumber + " * " + SecondNumber + " = " + (FirstNumber / SecondNumber));
+        }
     }
 }
